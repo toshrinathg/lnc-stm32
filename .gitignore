@@ -1,0 +1,7 @@
+PYTHON/venv/
+STMCubeIDE/.metadata/
+STMCubeIDE/LNC_STM/Debug/
+LIVE_TEST.mp4
+__pycache__/
+.DS_Store
+Thumbs.db

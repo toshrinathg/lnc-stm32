@@ -1,0 +1,4 @@
+loss,rlnc_total,rlnc_success,rlnc_failure,rlnc_rate,norlnc_total,norlnc_success,norlnc_failure,norlnc_rate
+0,100,97,3,97.0,98,74,24,75.51
+30,100,74,26,74.0,74,16,58,21.62
+50,100,59,41,59.0,85,0,85,0.0
